@@ -1,0 +1,4 @@
+bucket  = "<add ur bucket name here >"
+key     = "vpc/terraform.tfstate"
+region  = "<add ur aws region here>"
+encrypt = true 
